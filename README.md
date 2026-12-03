@@ -2,6 +2,8 @@
 
 Paste a Solana token address, get a plain-English safety check before you swap.
 
+**Live demo: https://beforeyouswap.netlify.app/**
+
 BeforeYouSwap is a pre-swap safety check for Solana tokens. You paste a token's mint address and, in seconds, you get a simple verdict — "No big red flags found", "Be careful — some warnings", or "High risk — think twice" — plus a 0–100 safety score and a card for each check, written in plain language with no crypto jargon. It is built for people who are new to crypto and about to swap into a token they know nothing about.
 
 ## What it does
@@ -52,7 +54,7 @@ Environment variables (in `.env`, or exported in your shell — note: `server.js
 | Variable | Default | Meaning |
 |---|---|---|
 | `COINGECKO_API_KEY` | _(empty)_ | Your CoinGecko API key. Without it, the app runs in **basic mode**: price + Solana checks only; liquidity, pool age, and holder checks show as "unknown". |
-| `COINGECKO_API_BASE` | `https://api.coingecko.com` | Use `https://pro-api.coingecko.com` with a Pro/Analyst key. |
+| `COINGECKO_API_BASE` | `https://api.coingecko.com` | Use `https://pro-api.coingecko.com/api/v3` with a Pro/Analyst key. A bare host also works — the app appends `/api/v3` when missing. |
 | `COINGECKO_KEY_HEADER` | `x-cg-pro-api-key` | Header used to send the key (`x-cg-demo-api-key` for demo keys on the public API). |
 | `PORT` | `8791` | Port the server listens on. |
 
