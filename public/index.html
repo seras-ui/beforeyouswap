@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BeforeYouSwap — Check a Solana token before you buy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>BeforeYouSwap</h1>
+      <p class="tagline">Thinking of buying a Solana token? Paste its address below and get a plain-English safety check first — in seconds.</p>
+    </header>
+
+    <section class="checker">
+      <label for="address">Token address (the long code that identifies the token)</label>
+      <div class="input-row">
+        <input id="address" type="text" placeholder="Paste a Solana token address…" autocomplete="off" spellcheck="false">
+        <button id="checkBtn">Check token</button>
+      </div>
+      <div class="examples">
+        <span>Try an example:</span>
+        <button class="chip" data-address="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+        <button class="chip" data-address="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</button>
+        <button class="chip" data-address="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</button>
+      </div>
+      <p id="error" class="error" hidden></p>
+      <p id="loading" class="loading" hidden>Checking the token on the blockchain and looking up its market data…</p>
+    </section>
+
+    <section id="result" hidden>
+      <div id="verdictBanner" class="verdict">
+        <div class="verdict-text">
+          <div id="verdictTitle" class="verdict-title"></div>
+          <div id="tokenLine" class="token-line"></div>
+          <div id="priceLine" class="price-line"></div>
+        </div>
+        <div class="score-box">
+          <div id="scoreNum" class="score-num"></div>
+          <div class="score-label">safety score / 100</div>
+        </div>
+      </div>
+
+      <div id="checks" class="checks"></div>
+
+      <p id="notes" class="notes"></p>
+      <p class="disclaimer">This is a quick check, not a guarantee. Any token can still lose value. Never spend money you cannot afford to lose.</p>
+    </section>
+
+    <section class="how">
+      <h2>What we check</h2>
+      <ul>
+        <li><strong>Can more tokens be printed?</strong> If the creator can create new tokens at any time, yours can become worth less.</li>
+        <li><strong>Can your wallet be frozen?</strong> Some tokens let the creator freeze them in your wallet so you cannot sell.</li>
+        <li><strong>Is there enough money in the trading pool?</strong> If the pool is tiny, selling can be hard and prices swing wildly.</li>
+        <li><strong>How old is the market?</strong> Brand-new tokens are far more likely to be scams.</li>
+        <li><strong>Who holds the tokens?</strong> If a few wallets hold most of them, one seller can crash the price.</li>
+        <li><strong>Did the price just crash?</strong> A sudden big drop in the last 24 hours is a warning sign.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Market data from <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a> · Token settings read directly from the Solana blockchain · Built for the Long Tail hackathon</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
