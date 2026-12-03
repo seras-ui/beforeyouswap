@@ -22,7 +22,7 @@ function isValidAddress(addr) {
   return typeof addr === 'string' && BASE58_RE.test(addr);
 }
 
-async function fetchJson(url, options = {}, timeoutMs = 12000) {
+async function fetchJson(url, options = {}, timeoutMs = 20000) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
