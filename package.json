@@ -1,0 +1,1 @@
+{"description":"BeforeYouSwap — a plain-English safety check for Solana tokens, built for the Long Tail hackathon (CoinGecko API + Solana).","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"beforeyouswap","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
