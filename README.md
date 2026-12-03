@@ -19,9 +19,19 @@ Each check is shown as OK / warning / danger / unknown with a one-paragraph expl
 
 ## Screenshots
 
-<!-- TODO: add 2–4 screenshots or a GIF of the checker and a sample result here before submitting. -->
+The checker form:
 
-_Screenshots coming soon — run the app locally (below) to see it live._
+![Checker form](docs/screenshot-home.png)
+
+An established token (Bonk) — all checks pass, with one honest warning: the 10
+biggest wallets together hold about 40% of the supply.
+
+![Bonk result](docs/screenshot-bonk.png)
+
+A token launched about a day earlier (Dark Ghost) — the pool holds only about
+$1,426 and the market is brand new, so the verdict drops to "Be careful".
+
+![Brand-new token result](docs/screenshot-risky.png)
 
 ## Setup
 
