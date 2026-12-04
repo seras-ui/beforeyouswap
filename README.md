@@ -3,6 +3,7 @@
 Paste a Solana token address, get a plain-English safety check before you swap.
 
 **Live demo: https://beforeyouswap.netlify.app/**
+**Demo video: https://youtu.be/IzEL0bOkxIQ**
 
 BeforeYouSwap is a pre-swap safety check for Solana tokens. You paste a token's mint address and, in seconds, you get a simple verdict — "No big red flags found", "Be careful — some warnings", or "High risk — think twice" — plus a 0–100 safety score and a card for each check, written in plain language with no crypto jargon. It is built for people who are new to crypto and about to swap into a token they know nothing about.
 
